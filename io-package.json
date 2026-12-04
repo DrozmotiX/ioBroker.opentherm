@@ -62,6 +62,7 @@
         "readme": "https://github.com/DrozmotiX/ioBroker.opentherm/blob/master/README.md",
         "loglevel": "info",
         "mode": "daemon",
+        "declareUsedResources": true,
         "type": "hardware",
         "compact": true,
         "connectionType": "local",

@@ -18,6 +18,7 @@ const net = require('node:net');
 // Opentherm specific librarys to translate hex-values
 const checkhex = require(`${__dirname}/lib/otgwdec`);
 const translatehex = require(`${__dirname}/lib/openthermdec`);
+const { registerUsedResource } = require('./lib/usedResources');
 
 let client, values, objtype, serialPort;
 
@@ -81,6 +82,7 @@ class Opentherm extends utils.Adapter {
 
             // Event at successful connection by USB
             serialPort.on('open', error => {
+                registerUsedResource(this, 'serialPort', { port: USB_Device }).catch(() => {});
                 this.log.error(`Issues  opening USB data connection : ${error}`);
 
                 // Get a list of all USB devices
