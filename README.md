@@ -44,6 +44,7 @@ If you like my work, please feel free to provide a personal donation
 
 ### __WORK IN PROGRESS__
 * (DutchmanNL) Maintenance: raise Node.js to 22, modernise CI and release tooling, update dependencies, resolve repository checker findings
+* (@GermanBluefox) In USB mode, the used serial port is reported to js-controller 8, which warns when a port is used twice
 
 ### 0.2.5 (2022-07-23) - Message library updated
 * (DutchmanNL) Message library updated
